@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-08T15:16:21+08:00",
+  "fetched_at": "2026-12-09T13:35:12+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-24",
-    "end": "2026-12-08",
+    "start": "2026-11-25",
+    "end": "2026-12-09",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,126 +14,126 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-24&enddt=2026-12-08",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 105 ms"
+      "detail": "HTTP 200, 59 KB in 1430 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-24&enddt=2026-12-08&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09&from=100",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 54 ms"
+      "detail": "HTTP 200, 28 KB in 295 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 95 ms"
+      "detail": "HTTP 200, 148 KB in 90 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 142 ms"
+      "detail": "HTTP 200, 1 KB in 172 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 81 ms"
+      "detail": "HTTP 200, 361 KB in 50 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 59 ms"
+      "detail": "HTTP 200, 156 KB in 50 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 108 ms"
+      "detail": "HTTP 200, 1 KB in 50 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 126 ms"
+      "detail": "HTTP 200, 657 KB in 174 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 57 ms"
+      "detail": "HTTP 200, 153 KB in 60 ms"
     },
     {
-      "name": "Credo Technology Group Holding Ltd filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/index.json",
+      "name": "BKV Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 164 ms"
+      "detail": "HTTP 200, 3 KB in 82 ms"
     },
     {
-      "name": "Credo Technology Group Holding Ltd press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+      "name": "BKV Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 215 KB in 112 ms"
+      "detail": "HTTP 200, 19 KB in 100 ms"
     },
     {
-      "name": "Medtronic plc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026075604/index.json",
+      "name": "C3.ai, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 121 ms"
+      "detail": "HTTP 200, 1 KB in 71 ms"
     },
     {
-      "name": "Medtronic plc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026075604/exhibit991-fy27q2earningsr.htm",
+      "name": "C3.ai, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm",
       "ok": true,
-      "detail": "HTTP 200, 811 KB in 133 ms"
+      "detail": "HTTP 200, 297 KB in 60 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 124 ms"
+      "detail": "HTTP 200, 3,175 KB in 57 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 98 ms"
+      "detail": "HTTP 200, 4,447 KB in 189 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 85 ms"
+      "detail": "HTTP 200, 2,745 KB in 266 ms"
     },
     {
-      "name": "Credo Technology Group Holding Ltd company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001807794.json",
+      "name": "BKV Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 935 KB in 139 ms"
+      "detail": "HTTP 200, 709 KB in 141 ms"
     },
     {
-      "name": "Medtronic plc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001613103.json",
+      "name": "C3.ai, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001577526.json",
       "ok": true,
-      "detail": "HTTP 200, 3,217 KB in 137 ms"
+      "detail": "HTTP 200, 1,078 KB in 231 ms"
     },
     {
       "name": "Cencora, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001140859.json",
       "ok": true,
-      "detail": "HTTP 200, 3,893 KB in 148 ms"
+      "detail": "HTTP 200, 3,893 KB in 319 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001140859.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001613103.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001577526.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001807794.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -141,11 +141,11 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1613103_000162828026075604_exhibit991-fy27q2earningsr.htm",
-    "www.sec.gov_Archives_edgar_data_1613103_000162828026075604_index.json",
+    "www.sec.gov_Archives_edgar_data_1577526_000157752626000186_ex991-fy27xq2earnings.htm",
+    "www.sec.gov_Archives_edgar_data_1577526_000157752626000186_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1807794_000162828026076473_credoq22027ex-991.htm",
-    "www.sec.gov_Archives_edgar_data_1807794_000162828026076473_index.json"
+    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_index.json",
+    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_tm2630122d2_ex99-1.htm"
   ]
 }
